@@ -1,0 +1,34 @@
+hotkey:
+  key: space
+  modifiers: [ctrl, option]
+
+style:
+  background: "#1e1e2d"
+  border: "#cfd6f1"
+  text: "#cfd6f1"
+  font_size: 14
+  font_family: "Monaspace Neon"
+  opacity: 0.85
+
+menu:
+  - key: "p"
+    desc: Power
+    submenu:
+      - key: "s"
+        desc: Sleep
+        cmd: pmset sleepnow
+      - key: "r"
+        desc: Reboot
+        cmd: sudo reboot
+  - key: "o"
+    desc: Open App
+    submenu:
+      - key: "t"
+        desc: Terminal
+        cmd: open -a Terminal
+      - key: "s"
+        desc: Safari
+        cmd: open -a Safari
+  - key: "e"
+    desc: Say Hello
+    cmd: say hello
